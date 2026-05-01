@@ -1,0 +1,270 @@
+<link href="https://fonts.googleapis.com/css2?family=Capriola:wght@400&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<div class="roots-process-wrapper">
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="gradient-text">Stress-Free</span> Property Ownership
+                </h2>
+                <p class="section-subtitle">
+                    Getting started with professional property management is easier than you think. Here's how we make the transition seamless.
+                </p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Property Consultation</h3>
+                    <p class="step-description">
+                        We start with an initial consultation to learn about your property and discuss your goals.
+                    </p>
+                    <div class="step-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Professional Marketing</h3>
+                    <p class="step-description">
+                        We handle pricing, photos, and marketing to attract quality tenants while keeping you informed.
+                    </p>
+                    <div class="step-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Relax & Collect Rent</h3>
+                    <p class="step-description">
+                        With quality tenants in place, we handle day-to-day management while you collect rent.
+                    </p>
+                    <div class="step-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<style>
+    .roots-process-wrapper {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+        box-sizing: border-box;
+        font-family: 'Work Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+        --primary-dark: #2D3748;
+        --primary-medium: #69475B;
+        --accent-coral: #C99383;
+        --accent-lavender: #B5A7C2;
+        --light-background: #F5F5F5;
+        --neutral-mint: #F7F9F8;
+
+        --primary-light: rgba(45, 55, 72, 0.1);
+        --primary-medium-light: rgba(105, 71, 91, 0.8);
+        --coral-light: rgba(201, 147, 131, 0.2);
+        --coral-dark: rgba(201, 147, 131, 0.9);
+        --lavender-light: rgba(181, 167, 194, 0.2);
+        --lavender-dark: rgba(181, 167, 194, 0.8);
+    }
+
+    .roots-process-wrapper * {
+        box-sizing: border-box;
+    }
+
+    .roots-process-wrapper .process-section {
+        padding: 80px 0 64px 0;
+        background: var(--light-background);
+        width: 100%;
+    }
+
+    .roots-process-wrapper .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        width: 100%;
+    }
+
+    .roots-process-wrapper .section-header {
+        text-align: center;
+        margin-bottom: 64px;
+    }
+
+    .roots-process-wrapper .section-title {
+        font-family: 'Capriola', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: clamp(2.5rem, 5vw, 3rem);
+        color: var(--primary-dark);
+        margin: 0 0 16px 0;
+        line-height: 1.1;
+    }
+
+    .roots-process-wrapper .gradient-text {
+        background: linear-gradient(135deg, var(--accent-coral), var(--accent-lavender));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .roots-process-wrapper .section-subtitle {
+        font-size: 1.125rem;
+        color: var(--primary-medium-light);
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.6;
+    }
+
+    .roots-process-wrapper .steps-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+        width: 100%;
+    }
+
+    .roots-process-wrapper .step-card {
+        position: relative;
+        background: var(--neutral-mint);
+        border: 2px solid var(--lavender-light);
+        border-radius: 20px;
+        padding: 32px;
+        text-align: center;
+        transition: all 0.3s ease;
+        box-shadow: 0 8px 16px var(--primary-light);
+        width: 100%;
+    }
+
+    .roots-process-wrapper .step-card:hover {
+        transform: translateY(-8px);
+        border-color: var(--accent-lavender);
+        box-shadow: 0 20px 40px rgba(45, 55, 72, 0.12);
+    }
+
+    .roots-process-wrapper .step-number {
+        width: 40px;
+        height: 40px;
+        background: linear-gradient(135deg, var(--accent-coral), var(--coral-dark));
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: 700;
+        font-size: 16px;
+        margin: 0 auto 24px auto;
+        transition: all 0.3s ease;
+    }
+
+    .roots-process-wrapper .step-card:hover .step-number {
+        transform: scale(1.1);
+        background: linear-gradient(135deg, var(--accent-lavender), var(--lavender-dark));
+    }
+
+    .roots-process-wrapper .step-title {
+        font-family: 'Capriola', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 1.25rem;
+        color: var(--primary-dark);
+        margin: 0 0 16px 0;
+    }
+
+    .roots-process-wrapper .step-description {
+        color: var(--primary-medium);
+        line-height: 1.6;
+        margin: 0 0 24px 0;
+        font-size: 15px;
+    }
+
+    .roots-process-wrapper .step-icon {
+        width: 64px;
+        height: 64px;
+        background: linear-gradient(135deg, var(--primary-medium), var(--primary-dark));
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+        transition: all 0.3s ease;
+    }
+
+    .roots-process-wrapper .step-card:hover .step-icon {
+        background: linear-gradient(135deg, var(--accent-coral), var(--accent-lavender));
+        transform: scale(1.1);
+    }
+
+    .roots-process-wrapper .step-icon svg {
+        width: 28px;
+        height: 28px;
+        color: white;
+    }
+
+    @media (max-width: 900px) {
+        .roots-process-wrapper .steps-grid {
+            grid-template-columns: 1fr;
+            gap: 24px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .roots-process-wrapper .process-section {
+            padding: 60px 0 40px 0;
+        }
+
+        .roots-process-wrapper .container {
+            padding: 0 16px;
+        }
+
+        .roots-process-wrapper .section-header {
+            margin-bottom: 40px;
+        }
+
+        .roots-process-wrapper .steps-grid {
+            grid-template-columns: 1fr;
+            gap: 20px;
+            max-width: 400px;
+        }
+
+        .roots-process-wrapper .step-card {
+            padding: 24px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .roots-process-wrapper .process-section {
+            padding: 40px 0 30px 0;
+        }
+
+        .roots-process-wrapper .step-card {
+            padding: 20px;
+        }
+
+        .roots-process-wrapper .step-title {
+            font-size: 1.125rem;
+        }
+
+        .roots-process-wrapper .step-description {
+            font-size: 14px;
+        }
+
+        .roots-process-wrapper .step-icon {
+            width: 56px;
+            height: 56px;
+        }
+
+        .roots-process-wrapper .step-icon svg {
+            width: 24px;
+            height: 24px;
+        }
+    }
+</style>
